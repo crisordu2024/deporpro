@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#061735">
-  <meta name="description" content="Descarga DEPOR PRO para Android TV y móviles Android. Todos tus eventos deportivos en un solo lugar.">
+  <meta name="description" content="Descarga DEPOR PRO para  móviles Android. Todos tus eventos deportivos en un solo lugar.">
   <title>DEPOR PRO | Descarga oficial</title>
   <style>
     :root {
@@ -98,11 +98,11 @@
 
       <div class="options">
         <article class="option">
-          <h2>📺 Android TV</h2>
-          <p>Abre Downloader en tu televisor Android, introduce este código y comienza la descarga.</p>
-          <div class="code" id="downloadCode">8919108</div>
+          <h2>📺 Acceso</h2>
+          <p>Usa este codigo, Podras entrar en la Aplicacion.</p>
+          <div class="code" id="downloadCode">------</div>
           <button class="btn yellow" type="button" id="copyButton" onclick="copyCode()">COPIAR CÓDIGO</button>
-          <p class="small" id="copyStatus" aria-live="polite">En Downloader, selecciona el campo de código e introdúcelo.</p>
+          <p class="small" id="copyStatus" aria-live="polite">En la app, selecciona el campo de código e introdúcelo.</p>
         </article>
 
         <article class="option">
@@ -125,9 +125,9 @@
       const status = document.getElementById('copyStatus');
       try {
         await navigator.clipboard.writeText(code);
-        status.textContent = '¡Código copiado! Abre Downloader en tu Android TV.';
+        status.textContent = '¡Código copiado! Abre la aplicacion.';
       } catch (e) {
-        status.textContent = 'Tu código Downloader es: ' + code;
+        status.textContent = 'Tu código Acceso es: ' + code;
       }
     }
   </script>
